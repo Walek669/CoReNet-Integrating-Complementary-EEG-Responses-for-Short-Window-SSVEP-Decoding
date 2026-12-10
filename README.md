@@ -10,3 +10,6 @@ All models were tested using Pytorch. All the following steps are assumed to be 
 First, all the datasets need to be downloaded. The Benchmark dataset and the BETA dataset  can be obtained from http://bci.med.tsinghua.edu.cn/download.html.
 # Results
 The figure shows the experimental results of the comparison method and the method presented in this paper. All the methods were experimentally tested under five different observation time windows.
+<img width="722" height="830" alt="image" src="https://github.com/user-attachments/assets/f6c0bc3a-6636-47f0-abe5-b834f247dad6" />
+
+Fig. 2. Classification performance of CoReNet and the comparison methods under different observation windows on (a) the Benchmark dataset and (b) the BETA dataset. (* denotes p<0.05; ** denotes p<0.01; and ***denotes p<0.001)
